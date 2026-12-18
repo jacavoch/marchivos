@@ -292,6 +292,11 @@ body.marchivos.rename-wide .container{max-width:1480px;width:calc(100% - 64px);m
  #renameScreen .rename-bottom{position:static;box-shadow:none}
  #renameScreen .seg small{font-size:12px}
 }
+
+/* MARCHIVOS V1.5: opción «Sin fecha» por fila */
+#renameScreen td .rename-nodate{display:flex;flex-direction:row;align-items:center;gap:6px;margin-top:6px;font-size:13px;font-weight:600;color:var(--gris);cursor:pointer;width:max-content}
+#renameScreen td .rename-nodate[hidden]{display:none}
+#renameScreen td .rename-nodate input{width:16px;height:16px;margin:0;accent-color:var(--verde)}
 </style>
 </head>
 <body class="marchivos rename-wide">
@@ -310,7 +315,7 @@ body.marchivos.rename-wide .container{max-width:1480px;width:calc(100% - 64px);m
    <div class="rename-card"><div id="renameContent"></div></div>
   </section>
  </main>
- <footer class="footer">MARCHIVOS V1.4.1 · Creado por Alexander Cavanzo</footer>
+ <footer class="footer">MARCHIVOS V1.5.0 · Creado por Alexander Cavanzo</footer>
 </div>
 <script type="application/json" id="glosarioIncluido">{"schemaVersion":1,"updatedAt":"2026-09-25T17:43:00.000Z","entries":[{"phrase":"Lista Chequeo","target":"FFI29_Lista_Chequeo"},{"phrase":"FFI29","target":"FFI29_Lista_Chequeo"},{"phrase":"FFI.29","target":"FFI29_Lista_Chequeo"},{"phrase":"informe de supervision unico pago","target":"FCO62_Informe_Unico_Pago"},{"phrase":"FCO55","target":"FCO55_Informe_Oportunidad"},{"phrase":"Informe de Oportunidad y Conveniencia","target":"FCO55_Informe_Oportunidad"},{"phrase":"FCO56","target":"FCO56_Estudios_Previos"},{"phrase":"Estudios Previos","target":"FCO56_Estudios_Previos"},{"phrase":"FCO57","target":"FCO57_Solicitud_Cotizacion"},{"phrase":"Solicitud de Cotización","target":"FCO57_Solicitud_Cotizacion"},{"phrase":"FCO58","target":"FCO58_Valoracion_Riesgos"},{"phrase":"Valoración de Riesgos","target":"FCO58_Valoracion_Riesgos"},{"phrase":"FCO59","target":"FCO59_Evaluacion_Cotizacion"},{"phrase":"Evaluación de Cotización","target":"FCO59_Evaluacion_Cotizacion"},{"phrase":"FCO60","target":"FCO60_Acta_Inicio"},{"phrase":"FCO61","target":"FCO61_Solicitud_Adicion_Prorroga"},{"phrase":"Solicitud de Adición o Prórroga","target":"FCO61_Solicitud_Adicion_Prorroga"},{"phrase":"FCO62","target":"FCO62_Informe_Unico_Pago"},{"phrase":"Informe Único de Pago","target":"FCO62_Informe_Unico_Pago"},{"phrase":"FCO63","target":"FCO63_Acta_Suspension"},{"phrase":"Acta de Suspensión","target":"FCO63_Acta_Suspension"},{"phrase":"FCO64","target":"FCO64_Acta_Reinicio"},{"phrase":"Acta de Reinicio","target":"FCO64_Acta_Reinicio"},{"phrase":"FCO66","target":"FCO66_Acta_Recibo_Satisfaccion"},{"phrase":"FCO67","target":"FCO67_Acta_Liquidacion"},{"phrase":"FCO69","target":"FCO69_Acta_Pago_Parcial"},{"phrase":"Acta de Pago Parcial","target":"FCO69_Acta_Pago_Parcial"},{"phrase":"FCO70","target":"FCO70_Evaluacion_Proveedor"},{"phrase":"Evaluación de Proveedor","target":"FCO70_Evaluacion_Proveedor"},{"phrase":"FCO74","target":"FCO74_Acta_Pago_Final"},{"phrase":"Acta de Pago Final","target":"FCO74_Acta_Pago_Final"},{"phrase":"FCO75","target":"FCO75_Acta_Liquidacion_Unilateral"},{"phrase":"Acta de Liquidación Unilateral","target":"FCO75_Acta_Liquidacion_Unilateral"},{"phrase":"FCO76","target":"FCO76_Informe_Cumplimiento"},{"phrase":"Informe Cumplimiento de Actividades","target":"Informe_Actividades"},{"phrase":"FCO77","target":"FCO77_Informe_Cumplimiento"},{"phrase":"Reporte de Entrega de Bienes, Elementos y Trabajos","target":"FCO77_Informe_Cumplimiento"},{"phrase":"FTH71","target":"FTH71_Valoracion_Hoja_Vida"},{"phrase":"Valoración de Hoja de Vida","target":"FTH71_Valoracion_Hoja_Vida"},{"phrase":"FTH146","target":"FTH146_Solicitud_Contrato"},{"phrase":"Solicitud de Contrato","target":"FTH146_Solicitud_Contrato"},{"phrase":"Designación de Supervisor","target":"Designacion_Supervisor"},{"phrase":"FFI19","target":"FFI19_Retefuente"},{"phrase":"Retefuente","target":"FFI19_Retefuente"},{"phrase":"Medidas Correctivas","target":"Medidas_Correctivas"},{"phrase":"OPA(x)","target":"OPA"},{"phrase":"Certificado de Disponibilidad Presupuestal","target":"CDP"},{"phrase":"Tarjeta Profesional","target":"Tarjeta_Profesional"},{"phrase":"Propuesta Tecno Económica","target":"Propuesta_Tecno_Economica"},{"phrase":"Cotización","target":"Cotizacion"},{"phrase":"Salida de Almacén","target":"Salida_Almacen"},{"phrase":"Cuenta de Cobro","target":"Cuenta_Cobro"},{"phrase":"Factura","target":"Factura"},{"phrase":"Certificado de Parafiscales","target":"Parafiscales"},{"phrase":"Certificado de Pensión","target":"Certificado_Pension"},{"phrase":"Certificado de Salud","target":"Certificado_Salud"},{"phrase":"Certificado de ARL","target":"Certificado_ARL"},{"phrase":"Certificado de Libreta Militar","target":"Certificado_Libreta_Militar"},{"phrase":"Certificado de Delitos Sexuales","target":"Certificado_Delitos_Sexual"},{"phrase":"Antecedentes Procuraduría","target":"Antecedentes_Procuraduria"},{"phrase":"Antecedentes Contraloría","target":"Antecedentes_Contraloria"},{"phrase":"Certificado de Junta Central de Contadores","target":"Certificado_Jcc"},{"phrase":"Procuraduría Empresa","target":"Procuraduria_Empresa"},{"phrase":"Procuraduría Representante Legal","target":"Procuraduria_RL"},{"phrase":"Contraloría Empresa","target":"Contraloria_Empresa"},{"phrase":"Contraloría Representante Legal","target":"Contraloria_RL"},{"phrase":"Cámara de Comercio","target":"Camara_Comercio"},{"phrase":"Póliza de Responsabilidad Civil","target":"Poliza_RC"},{"phrase":"Póliza de Cumplimiento","target":"Poliza_Cumplimiento"},{"phrase":"Antecedentes Judiciales","target":"Antecedentes_Judiciales"},{"phrase":"Hoja de Vida SIGEP","target":"Hoja_Vida_Sigep"},{"phrase":"Hoja de Vida","target":"Hoja_Vida"},{"phrase":"Certificado de Inexistencia","target":"Certificado_Inexistencia"},{"phrase":"Equivalente Acta de Inicio","target":"Equivalente_Acta_Inicio"},{"phrase":"Equivalente Acta de Liquidación","target":"Equivalente_Acta_Liquidacion"},{"phrase":"Equivalente Acta de Satisfacción","target":"Equivalente_Acta_Satisfaccion"},{"phrase":"Equivalente Acto de Apertura","target":"Equivalente_Acto_Apertura"},{"phrase":"Equivalente Análisis de Sector","target":"Equivalente_Analisis_Sector"},{"phrase":"Equivalente No Personal","target":"Equivalente_No_Personal"},{"phrase":"Cédula","target":"Cedula"},{"phrase":"RUT","target":"RUT"},{"phrase":"REDAM","target":"REDAM"},{"phrase":"Examen ocupacional","target":"Examen_Ocupacional"},{"phrase":"Seguridad social","target":"Seguridad_Social"},{"phrase":"Acta de inicio","target":"Acta_Inicio"},{"phrase":"Acta de liquidación","target":"Acta_Liquidacion"},{"phrase":"Acta de recibo a satisfacción","target":"Acta_Recibo_Satisfaccion"},{"phrase":"Acuerdo de confidencialidad e imparcialidad","target":"Acuerdo_Confidencialidad"},{"phrase":"ioc","target":"FCO55_Informe_Oportunidad"},{"phrase":"informe oportunidad conveniencia","target":"FCO55_Informe_Oportunidad"},{"phrase":"informe oportunidad","target":"FCO55_Informe_Oportunidad"},{"phrase":"informe conveniencia","target":"FCO55_Informe_Oportunidad"},{"phrase":"FCO55 Informe Oportunidad","target":"FCO55_Informe_Oportunidad"},{"phrase":"FCO.55","target":"FCO55_Informe_Oportunidad"},{"phrase":"estudio previo","target":"FCO56_Estudios_Previos"},{"phrase":"FCO56 Estudios Previos","target":"FCO56_Estudios_Previos"},{"phrase":"FCO.56","target":"FCO56_Estudios_Previos"},{"phrase":"solicitud cotizacion","target":"FCO57_Solicitud_Cotizacion"},{"phrase":"solicitud cotizaciones","target":"FCO57_Solicitud_Cotizacion"},{"phrase":"solicitudes cotizacion","target":"FCO57_Solicitud_Cotizacion"},{"phrase":"solicitudes cotizaciones","target":"FCO57_Solicitud_Cotizacion"},{"phrase":"formato solicitud cotizaciones","target":"FCO57_Solicitud_Cotizacion"},{"phrase":"FCO57 Solicitud Cotizacion","target":"FCO57_Solicitud_Cotizacion"},{"phrase":"FCO.57","target":"FCO57_Solicitud_Cotizacion"},{"phrase":"matriz riesgos","target":"FCO58_Valoracion_Riesgos"},{"phrase":"matriz riesgo","target":"FCO58_Valoracion_Riesgos"},{"phrase":"matriz","target":"FCO58_Valoracion_Riesgos"},{"phrase":"riesgos","target":"FCO58_Valoracion_Riesgos"},{"phrase":"riesgo","target":"FCO58_Valoracion_Riesgos"},{"phrase":"valoracion riesgo","target":"FCO58_Valoracion_Riesgos"},{"phrase":"valoracion riesgos","target":"FCO58_Valoracion_Riesgos"},{"phrase":"valoracion mitigacion riesgo","target":"FCO58_Valoracion_Riesgos"},{"phrase":"analisis valoracion mitigacion riesgo","target":"FCO58_Valoracion_Riesgos"},{"phrase":"formato analisis valoracion mitigacion riesgo","target":"FCO58_Valoracion_Riesgos"},{"phrase":"FCO58 Valoracion Riesgos","target":"FCO58_Valoracion_Riesgos"},{"phrase":"FCO.58","target":"FCO58_Valoracion_Riesgos"},{"phrase":"evaluacion cotizacion","target":"FCO59_Evaluacion_Cotizacion"},{"phrase":"evaluacion cotizaciones","target":"FCO59_Evaluacion_Cotizacion"},{"phrase":"evaluacion cotizacion aceptacion","target":"FCO59_Evaluacion_Cotizacion"},{"phrase":"formato evaluacion cotizaciones","target":"FCO59_Evaluacion_Cotizacion"},{"phrase":"FCO59 Evaluacion Cotizacion","target":"FCO59_Evaluacion_Cotizacion"},{"phrase":"FCO.59","target":"FCO59_Evaluacion_Cotizacion"},{"phrase":"FCO60 Acta Inicio","target":"FCO60_Acta_Inicio"},{"phrase":"FCO.60","target":"FCO60_Acta_Inicio"},{"phrase":"solicitud adicion","target":"FCO61_Solicitud_Adicion_Prorroga"},{"phrase":"solicitud prorroga","target":"FCO61_Solicitud_Adicion_Prorroga"},{"phrase":"solicitud adicion prorroga","target":"FCO61_Solicitud_Adicion_Prorroga"},{"phrase":"formato solicitud adicion","target":"FCO61_Solicitud_Adicion_Prorroga"},{"phrase":"formato solicitud prorroga","target":"FCO61_Solicitud_Adicion_Prorroga"},{"phrase":"FCO61 Solicitud Adicion Prorroga","target":"FCO61_Solicitud_Adicion_Prorroga"},{"phrase":"FCO.61","target":"FCO61_Solicitud_Adicion_Prorroga"},{"phrase":"informe unico pago","target":"FCO62_Informe_Unico_Pago"},{"phrase":"informe supervision unico pago","target":"FCO62_Informe_Unico_Pago"},{"phrase":"informe supervisor unico pago","target":"FCO62_Informe_Unico_Pago"},{"phrase":"inf supervision unico pago","target":"FCO62_Informe_Unico_Pago"},{"phrase":"inf supervisor unico pago","target":"FCO62_Informe_Unico_Pago"},{"phrase":"FCO62 Informe Unico Pago","target":"FCO62_Informe_Unico_Pago"},{"phrase":"FCO.62","target":"FCO62_Informe_Unico_Pago"},{"phrase":"acta suspension","target":"FCO63_Acta_Suspension"},{"phrase":"acta suspension contrato","target":"FCO63_Acta_Suspension"},{"phrase":"FCO63 Acta Suspension","target":"FCO63_Acta_Suspension"},{"phrase":"FCO.63","target":"FCO63_Acta_Suspension"},{"phrase":"acta reinicio","target":"FCO64_Acta_Reinicio"},{"phrase":"acta reinicio contrato","target":"FCO64_Acta_Reinicio"},{"phrase":"FCO64 Acta Reinicio","target":"FCO64_Acta_Reinicio"},{"phrase":"FCO.64","target":"FCO64_Acta_Reinicio"},{"phrase":"FCO66 Acta Recibo Satisfaccion","target":"FCO66_Acta_Recibo_Satisfaccion"},{"phrase":"FCO.66","target":"FCO66_Acta_Recibo_Satisfaccion"},{"phrase":"FCO67 Acta Liquidacion","target":"FCO67_Acta_Liquidacion"},{"phrase":"FCO.67","target":"FCO67_Acta_Liquidacion"},{"phrase":"parcial supervision","target":"FCO69_Acta_Pago_Parcial"},{"phrase":"acta pago parcial","target":"FCO69_Acta_Pago_Parcial"},{"phrase":"acta pago parcial informe supervision","target":"FCO69_Acta_Pago_Parcial"},{"phrase":"FCO69 Acta Pago Parcial","target":"FCO69_Acta_Pago_Parcial"},{"phrase":"FCO.69","target":"FCO69_Acta_Pago_Parcial"},{"phrase":"evaluacion proveedor","target":"FCO70_Evaluacion_Proveedor"},{"phrase":"evaluacion proveedores","target":"FCO70_Evaluacion_Proveedor"},{"phrase":"formato evaluacion proveedor","target":"FCO70_Evaluacion_Proveedor"},{"phrase":"formato evaluacion proveedores","target":"FCO70_Evaluacion_Proveedor"},{"phrase":"FCO70 Evaluacion Proveedor","target":"FCO70_Evaluacion_Proveedor"},{"phrase":"FCO.70","target":"FCO70_Evaluacion_Proveedor"},{"phrase":"acta pago final","target":"FCO74_Acta_Pago_Final"},{"phrase":"acta pago final contrato prestacion servicios","target":"FCO74_Acta_Pago_Final"},{"phrase":"FCO74 Acta Pago Final","target":"FCO74_Acta_Pago_Final"},{"phrase":"FCO.74","target":"FCO74_Acta_Pago_Final"},{"phrase":"acta liquidacion unilateral","target":"FCO75_Acta_Liquidacion_Unilateral"},{"phrase":"acta liquidacion unilateral contrato","target":"FCO75_Acta_Liquidacion_Unilateral"},{"phrase":"FCO75 Acta Liquidacion Unilateral","target":"FCO75_Acta_Liquidacion_Unilateral"},{"phrase":"FCO.75","target":"FCO75_Acta_Liquidacion_Unilateral"},{"phrase":"informe actividades","target":"Informe_Actividades"},{"phrase":"informe cumplimiento actividades","target":"Informe_Actividades"},{"phrase":"informe cumplimiento actividades cumplimiento obligaciones administrativas contratista","target":"Informe_Actividades"},{"phrase":"FCO76 Informe Cumplimiento Actividades","target":"FCO76_Informe_Cumplimiento"},{"phrase":"FCO.76","target":"FCO76_Informe_Cumplimiento"},{"phrase":"reporte entrega bienes","target":"FCO77_Informe_Cumplimiento"},{"phrase":"reporte entrega elementos","target":"FCO77_Informe_Cumplimiento"},{"phrase":"reporte entrega trabajos","target":"FCO77_Informe_Cumplimiento"},{"phrase":"reporte entrega bienes elementos trabajos","target":"FCO77_Informe_Cumplimiento"},{"phrase":"FCO77 Reporte Entrega Bienes","target":"FCO77_Informe_Cumplimiento"},{"phrase":"FCO.77","target":"FCO77_Informe_Cumplimiento"},{"phrase":"valoracion hoja vida","target":"FTH71_Valoracion_Hoja_Vida"},{"phrase":"valoracion hv","target":"FTH71_Valoracion_Hoja_Vida"},{"phrase":"valo hv","target":"FTH71_Valoracion_Hoja_Vida"},{"phrase":"val hv","target":"FTH71_Valoracion_Hoja_Vida"},{"phrase":"valor hv","target":"FTH71_Valoracion_Hoja_Vida"},{"phrase":"valoracion","target":"FTH71_Valoracion_Hoja_Vida"},{"phrase":"valor","target":"FTH71_Valoracion_Hoja_Vida"},{"phrase":"valo","target":"FTH71_Valoracion_Hoja_Vida"},{"phrase":"val","target":"FTH71_Valoracion_Hoja_Vida"},{"phrase":"valoracion hoja vida profesionales","target":"FTH71_Valoracion_Hoja_Vida"},{"phrase":"FTH71 Valoracion Hoja Vida","target":"FTH71_Valoracion_Hoja_Vida"},{"phrase":"FTH.71","target":"FTH71_Valoracion_Hoja_Vida"},{"phrase":"solicitud contrato","target":"FTH146_Solicitud_Contrato"},{"phrase":"solicitud contratos","target":"FTH146_Solicitud_Contrato"},{"phrase":"solicitud autorizacion contrato","target":"FTH146_Solicitud_Contrato"},{"phrase":"solicitud autorizacion contratos","target":"FTH146_Solicitud_Contrato"},{"phrase":"solicitud autorizacion contratos personas naturales","target":"FTH146_Solicitud_Contrato"},{"phrase":"FTH146 Solicitud Contrato","target":"FTH146_Solicitud_Contrato"},{"phrase":"FTH.146","target":"FTH146_Solicitud_Contrato"},{"phrase":"desig","target":"Designacion_Supervisor"},{"phrase":"designacion","target":"Designacion_Supervisor"},{"phrase":"desig supervisor","target":"Designacion_Supervisor"},{"phrase":"desig supervision","target":"Designacion_Supervisor"},{"phrase":"designacion supervisor","target":"Designacion_Supervisor"},{"phrase":"designacion supervision","target":"Designacion_Supervisor"},{"phrase":"designado como supervisor","target":"Designacion_Supervisor"},{"phrase":"M.01","target":"Designacion_Supervisor"},{"phrase":"retencion","target":"FFI19_Retefuente"},{"phrase":"retencion fuente","target":"FFI19_Retefuente"},{"phrase":"retencion fuente renta persona natural","target":"FFI19_Retefuente"},{"phrase":"formato retencion fuente","target":"FFI19_Retefuente"},{"phrase":"formato aplicacion retencion fuente renta persona natural","target":"FFI19_Retefuente"},{"phrase":"FFI19 Retefuente","target":"FFI19_Retefuente"},{"phrase":"FFI.19","target":"FFI19_Retefuente"},{"phrase":"consulta rnmc","target":"Medidas_Correctivas"},{"phrase":"certificado rnmc","target":"Medidas_Correctivas"},{"phrase":"medidas correctivas policia","target":"Medidas_Correctivas"},{"phrase":"rnmc","target":"Medidas_Correctivas"},{"phrase":"r n m c","target":"Medidas_Correctivas"},{"phrase":"registro nacional medidas correctivas","target":"Medidas_Correctivas"},{"phrase":"consulta medidas correctivas","target":"Medidas_Correctivas"},{"phrase":"orden pago automatica","target":"OPA"},{"phrase":"OPA","target":"OPA"},{"phrase":"disponibilidad presupuestal","target":"CDP"},{"phrase":"certificado disponibilidad presupuestal","target":"CDP"},{"phrase":"c d p","target":"CDP"},{"phrase":"disponibilidad presupuestaria","target":"CDP"},{"phrase":"certificado disponibilidad presupuestaria","target":"CDP"},{"phrase":"CDP","target":"CDP"},{"phrase":"tp","target":"Tarjeta_Profesional"},{"phrase":"t p","target":"Tarjeta_Profesional"},{"phrase":"tarj profesional","target":"Tarjeta_Profesional"},{"phrase":"tarjeta prof","target":"Tarjeta_Profesional"},{"phrase":"tarj prof","target":"Tarjeta_Profesional"},{"phrase":"propuesta economica","target":"Propuesta_Tecno_Economica"},{"phrase":"propuesta eco","target":"Propuesta_Tecno_Economica"},{"phrase":"propuesta tec eco","target":"Propuesta_Tecno_Economica"},{"phrase":"propuesta tececo","target":"Propuesta_Tecno_Economica"},{"phrase":"propuesta tecnica economica","target":"Propuesta_Tecno_Economica"},{"phrase":"cotizaciones","target":"Cotizacion"},{"phrase":"cotizaciones presentadas","target":"Cotizacion"},{"phrase":"CTZN","target":"Cotizacion"},{"phrase":"salida almacen","target":"Salida_Almacen"},{"phrase":"comprobante salida almacen","target":"Salida_Almacen"},{"phrase":"egreso almacen","target":"Salida_Almacen"},{"phrase":"cuenta cobro","target":"Cuenta_Cobro"},{"phrase":"cobro","target":"Cuenta_Cobro"},{"phrase":"cta cobro","target":"Cuenta_Cobro"},{"phrase":"facturas","target":"Factura"},{"phrase":"factura electronica","target":"Factura"},{"phrase":"factura venta","target":"Factura"},{"phrase":"factura electronica venta","target":"Factura"},{"phrase":"parafiscal","target":"Parafiscales"},{"phrase":"parafiscales","target":"Parafiscales"},{"phrase":"certificado parafiscal","target":"Parafiscales"},{"phrase":"certificado parafiscales","target":"Parafiscales"},{"phrase":"certificacion parafiscales","target":"Parafiscales"},{"phrase":"aportes parafiscales","target":"Parafiscales"},{"phrase":"afp","target":"Certificado_Pension"},{"phrase":"certificado afp","target":"Certificado_Pension"},{"phrase":"certificacion afp","target":"Certificado_Pension"},{"phrase":"certificado pension","target":"Certificado_Pension"},{"phrase":"certificacion pension","target":"Certificado_Pension"},{"phrase":"certificado afiliacion afp","target":"Certificado_Pension"},{"phrase":"certificacion afiliacion afp","target":"Certificado_Pension"},{"phrase":"certificado afiliacion pension","target":"Certificado_Pension"},{"phrase":"a f p","target":"Certificado_Pension"},{"phrase":"constancia afiliacion pension","target":"Certificado_Pension"},{"phrase":"certificado afiliacion pensiones","target":"Certificado_Pension"},{"phrase":"eps","target":"Certificado_Salud"},{"phrase":"certificado eps","target":"Certificado_Salud"},{"phrase":"certificacion eps","target":"Certificado_Salud"},{"phrase":"certificado salud","target":"Certificado_Salud"},{"phrase":"certificacion salud","target":"Certificado_Salud"},{"phrase":"certificado afiliacion eps","target":"Certificado_Salud"},{"phrase":"certificacion afiliacion eps","target":"Certificado_Salud"},{"phrase":"certificado afiliacion salud","target":"Certificado_Salud"},{"phrase":"e p s","target":"Certificado_Salud"},{"phrase":"constancia afiliacion salud","target":"Certificado_Salud"},{"phrase":"arl","target":"Certificado_ARL"},{"phrase":"afiliacion arl","target":"Certificado_ARL"},{"phrase":"certificado arl","target":"Certificado_ARL"},{"phrase":"certificacion arl","target":"Certificado_ARL"},{"phrase":"certificado afiliacion arl","target":"Certificado_ARL"},{"phrase":"certificacion afiliacion arl","target":"Certificado_ARL"},{"phrase":"a r l","target":"Certificado_ARL"},{"phrase":"afiliacion riesgos laborales","target":"Certificado_ARL"},{"phrase":"certificado afiliacion riesgos laborales","target":"Certificado_ARL"},{"phrase":"clm","target":"Certificado_Libreta_Militar"},{"phrase":"libreta militar","target":"Certificado_Libreta_Militar"},{"phrase":"libreta","target":"Certificado_Libreta_Militar"},{"phrase":"militar","target":"Certificado_Libreta_Militar"},{"phrase":"certificado militar","target":"Certificado_Libreta_Militar"},{"phrase":"certificado libreta militar","target":"Certificado_Libreta_Militar"},{"phrase":"certificacion libreta militar","target":"Certificado_Libreta_Militar"},{"phrase":"certificado situacion militar","target":"Certificado_Libreta_Militar"},{"phrase":"certificacion situacion militar","target":"Certificado_Libreta_Militar"},{"phrase":"c l m","target":"Certificado_Libreta_Militar"},{"phrase":"situacion militar","target":"Certificado_Libreta_Militar"},{"phrase":"delito sexual","target":"Certificado_Delitos_Sexual"},{"phrase":"delitos sexuales","target":"Certificado_Delitos_Sexual"},{"phrase":"certificado delito sexual","target":"Certificado_Delitos_Sexual"},{"phrase":"certificado delitos sexuales","target":"Certificado_Delitos_Sexual"},{"phrase":"certificacion delitos sexuales","target":"Certificado_Delitos_Sexual"},{"phrase":"antecedentes delitos sexuales","target":"Certificado_Delitos_Sexual"},{"phrase":"inhabilidades delitos sexuales","target":"Certificado_Delitos_Sexual"},{"phrase":"consulta delitos sexuales","target":"Certificado_Delitos_Sexual"},{"phrase":"Certificado Delitos Sexual","target":"Certificado_Delitos_Sexual"},{"phrase":"procuraduria","target":"Antecedentes_Procuraduria"},{"phrase":"disciplinario","target":"Antecedentes_Procuraduria"},{"phrase":"disciplinarios","target":"Antecedentes_Procuraduria"},{"phrase":"disciplinaria","target":"Antecedentes_Procuraduria"},{"phrase":"disciplinarias","target":"Antecedentes_Procuraduria"},{"phrase":"antecedente disciplinario","target":"Antecedentes_Procuraduria"},{"phrase":"antecedentes disciplinarios","target":"Antecedentes_Procuraduria"},{"phrase":"certificado procuraduria","target":"Antecedentes_Procuraduria"},{"phrase":"certificacion procuraduria","target":"Antecedentes_Procuraduria"},{"phrase":"antecedente procuraduria","target":"Antecedentes_Procuraduria"},{"phrase":"proc","target":"Antecedentes_Procuraduria"},{"phrase":"procuraduria general nacion","target":"Antecedentes_Procuraduria"},{"phrase":"certificacion disciplinaria","target":"Antecedentes_Procuraduria"},{"phrase":"contraloria","target":"Antecedentes_Contraloria"},{"phrase":"fiscal","target":"Antecedentes_Contraloria"},{"phrase":"fiscales","target":"Antecedentes_Contraloria"},{"phrase":"antecedente fiscal","target":"Antecedentes_Contraloria"},{"phrase":"antecedentes fiscales","target":"Antecedentes_Contraloria"},{"phrase":"certificado contraloria","target":"Antecedentes_Contraloria"},{"phrase":"certificacion contraloria","target":"Antecedentes_Contraloria"},{"phrase":"antecedente contraloria","target":"Antecedentes_Contraloria"},{"phrase":"contr","target":"Antecedentes_Contraloria"},{"phrase":"responsabilidad fiscal","target":"Antecedentes_Contraloria"},{"phrase":"boletin responsables fiscales","target":"Antecedentes_Contraloria"},{"phrase":"jcc","target":"Certificado_Jcc"},{"phrase":"junta contadores","target":"Certificado_Jcc"},{"phrase":"junta central contadores","target":"Certificado_Jcc"},{"phrase":"certificado junta contadores","target":"Certificado_Jcc"},{"phrase":"certificacion junta central contadores","target":"Certificado_Jcc"},{"phrase":"junta","target":"Certificado_Jcc"},{"phrase":"contadores","target":"Certificado_Jcc"},{"phrase":"j c c","target":"Certificado_Jcc"},{"phrase":"Certificado Jcc","target":"Certificado_Jcc"},{"phrase":"proc empresa","target":"Procuraduria_Empresa"},{"phrase":"produraduria empresa","target":"Procuraduria_Empresa"},{"phrase":"certificado procuraduria empresa","target":"Procuraduria_Empresa"},{"phrase":"antecedentes procuraduria empresa","target":"Procuraduria_Empresa"},{"phrase":"procuraduria persona juridica","target":"Procuraduria_Empresa"},{"phrase":"proc rl","target":"Procuraduria_RL"},{"phrase":"proc rpl","target":"Procuraduria_RL"},{"phrase":"proc representante legal","target":"Procuraduria_RL"},{"phrase":"procuraduria rl","target":"Procuraduria_RL"},{"phrase":"procuraduria rpl","target":"Procuraduria_RL"},{"phrase":"produraduria rl","target":"Procuraduria_RL"},{"phrase":"produraduria rpl","target":"Procuraduria_RL"},{"phrase":"produraduria representante legal","target":"Procuraduria_RL"},{"phrase":"procuraduria rep legal","target":"Procuraduria_RL"},{"phrase":"procuraduria rep leg","target":"Procuraduria_RL"},{"phrase":"contr empresa","target":"Contraloria_Empresa"},{"phrase":"certificado contraloria empresa","target":"Contraloria_Empresa"},{"phrase":"antecedentes contraloria empresa","target":"Contraloria_Empresa"},{"phrase":"contraloria persona juridica","target":"Contraloria_Empresa"},{"phrase":"contr rl","target":"Contraloria_RL"},{"phrase":"contr rpl","target":"Contraloria_RL"},{"phrase":"contr representante legal","target":"Contraloria_RL"},{"phrase":"contraloria rl","target":"Contraloria_RL"},{"phrase":"contraloria rpl","target":"Contraloria_RL"},{"phrase":"contraloria rep legal","target":"Contraloria_RL"},{"phrase":"contraloria rep leg","target":"Contraloria_RL"},{"phrase":"camara comercio","target":"Camara_Comercio"},{"phrase":"camara","target":"Camara_Comercio"},{"phrase":"comercio","target":"Camara_Comercio"},{"phrase":"rc","target":"Poliza_RC"},{"phrase":"r c","target":"Poliza_RC"},{"phrase":"rce","target":"Poliza_RC"},{"phrase":"responsabilidad civil","target":"Poliza_RC"},{"phrase":"responsabilidad civil extracontractual","target":"Poliza_RC"},{"phrase":"extracontractual","target":"Poliza_RC"},{"phrase":"extra contractual","target":"Poliza_RC"},{"phrase":"pol rc","target":"Poliza_RC"},{"phrase":"pol rce","target":"Poliza_RC"},{"phrase":"poliza responsabilidad civil","target":"Poliza_RC"},{"phrase":"seguro responsabilidad civil","target":"Poliza_RC"},{"phrase":"Poliza RC","target":"Poliza_RC"},{"phrase":"cump","target":"Poliza_Cumplimiento"},{"phrase":"cumpl","target":"Poliza_Cumplimiento"},{"phrase":"cumplimiento contractual","target":"Poliza_Cumplimiento"},{"phrase":"pol cump","target":"Poliza_Cumplimiento"},{"phrase":"pol cumpl","target":"Poliza_Cumplimiento"},{"phrase":"poliza cumplimiento","target":"Poliza_Cumplimiento"},{"phrase":"seguro cumplimiento","target":"Poliza_Cumplimiento"},{"phrase":"garantia cumplimiento","target":"Poliza_Cumplimiento"},{"phrase":"judicial","target":"Antecedentes_Judiciales"},{"phrase":"judiciales","target":"Antecedentes_Judiciales"},{"phrase":"penal","target":"Antecedentes_Judiciales"},{"phrase":"penales","target":"Antecedentes_Judiciales"},{"phrase":"policial","target":"Antecedentes_Judiciales"},{"phrase":"policiales","target":"Antecedentes_Judiciales"},{"phrase":"policia","target":"Antecedentes_Judiciales"},{"phrase":"policia nacional colombia","target":"Antecedentes_Judiciales"},{"phrase":"antecedente judicial","target":"Antecedentes_Judiciales"},{"phrase":"antecedentes policiales","target":"Antecedentes_Judiciales"},{"phrase":"certificado judicial","target":"Antecedentes_Judiciales"},{"phrase":"certificado judiciales","target":"Antecedentes_Judiciales"},{"phrase":"certificacion judicial","target":"Antecedentes_Judiciales"},{"phrase":"certificacion judiciales","target":"Antecedentes_Judiciales"},{"phrase":"pasado judicial","target":"Antecedentes_Judiciales"},{"phrase":"antecedentes penales","target":"Antecedentes_Judiciales"},{"phrase":"sigep","target":"Hoja_Vida_Sigep"},{"phrase":"hv sigep","target":"Hoja_Vida_Sigep"},{"phrase":"hoja vida sigep","target":"Hoja_Vida_Sigep"},{"phrase":"h v sigep","target":"Hoja_Vida_Sigep"},{"phrase":"sigep ii","target":"Hoja_Vida_Sigep"},{"phrase":"hv","target":"Hoja_Vida"},{"phrase":"hoja vida","target":"Hoja_Vida"},{"phrase":"h v","target":"Hoja_Vida"},{"phrase":"certificado inexistencia","target":"Certificado_Inexistencia"},{"phrase":"certificacion inexistencia","target":"Certificado_Inexistencia"},{"phrase":"certificado no existencia","target":"Certificado_Inexistencia"},{"phrase":"certificacion no existencia","target":"Certificado_Inexistencia"},{"phrase":"inexistencia personal","target":"Certificado_Inexistencia"},{"phrase":"certificado no existencia personal","target":"Certificado_Inexistencia"},{"phrase":"equivalente acta inicio","target":"Equivalente_Acta_Inicio"},{"phrase":"documento equivalente acta inicio","target":"Equivalente_Acta_Inicio"},{"phrase":"equivalente acta liquidacion","target":"Equivalente_Acta_Liquidacion"},{"phrase":"documento equivalente acta liquidacion","target":"Equivalente_Acta_Liquidacion"},{"phrase":"equivalente acta satisfaccion","target":"Equivalente_Acta_Satisfaccion"},{"phrase":"equivalente acta recibo satisfaccion","target":"Equivalente_Acta_Satisfaccion"},{"phrase":"documento equivalente acta recibo satisfaccion","target":"Equivalente_Acta_Satisfaccion"},{"phrase":"documento equivalente acta recibo satisfaccion contrato prestacion servicios","target":"Equivalente_Acta_Satisfaccion"},{"phrase":"equivalente acto apertura","target":"Equivalente_Acto_Apertura"},{"phrase":"documento equivalente acto apertura","target":"Equivalente_Acto_Apertura"},{"phrase":"documento equivalente acto apertura proceso seleccion","target":"Equivalente_Acto_Apertura"},{"phrase":"documento equivalente acto apertura proceso seleccion orden prestacion servicios","target":"Equivalente_Acto_Apertura"},{"phrase":"equivalente analisis sector","target":"Equivalente_Analisis_Sector"},{"phrase":"equivalente estudio sector","target":"Equivalente_Analisis_Sector"},{"phrase":"documento equivalente analisis sector","target":"Equivalente_Analisis_Sector"},{"phrase":"documento equivalente estudio sector","target":"Equivalente_Analisis_Sector"},{"phrase":"equivalente no existencia personal","target":"Equivalente_No_Personal"},{"phrase":"equivalente inexistencia personal","target":"Equivalente_No_Personal"},{"phrase":"documento equivalente no existencia personal","target":"Equivalente_No_Personal"},{"phrase":"cc","target":"Cedula"},{"phrase":"c c","target":"Cedula"},{"phrase":"cedula ciudadania","target":"Cedula"},{"phrase":"rut actualizado","target":"RUT"},{"phrase":"registro unico tributario","target":"RUT"},{"phrase":"r u t","target":"RUT"},{"phrase":"certificado redam","target":"REDAM"},{"phrase":"registro deudores alimentarios morosos","target":"REDAM"},{"phrase":"deudores alimentarios morosos","target":"REDAM"},{"phrase":"consulta redam","target":"REDAM"},{"phrase":"ocupacional","target":"Examen_Ocupacional"},{"phrase":"preocupacional","target":"Examen_Ocupacional"},{"phrase":"pre ocupacional","target":"Examen_Ocupacional"},{"phrase":"examen pre ocupacional","target":"Examen_Ocupacional"},{"phrase":"concepto medico ocupacional","target":"Examen_Ocupacional"},{"phrase":"concepto ocupacional","target":"Examen_Ocupacional"},{"phrase":"evaluacion medica ocupacional","target":"Examen_Ocupacional"},{"phrase":"certificado salud ocupacional","target":"Examen_Ocupacional"},{"phrase":"planilla","target":"Seguridad_Social"},{"phrase":"salud","target":"Seguridad_Social"},{"phrase":"pension","target":"Seguridad_Social"},{"phrase":"pensiones","target":"Seguridad_Social"},{"phrase":"planilla aportes","target":"Seguridad_Social"},{"phrase":"pagos seguridad social","target":"Seguridad_Social"},{"phrase":"soporte pagos seguridad social","target":"Seguridad_Social"},{"phrase":"pila","target":"Seguridad_Social"},{"phrase":"p i l a","target":"Seguridad_Social"},{"phrase":"planilla integrada liquidacion aportes","target":"Seguridad_Social"},{"phrase":"pago seguridad social","target":"Seguridad_Social"},{"phrase":"aportes seguridad social","target":"Seguridad_Social"},{"phrase":"acta inicio","target":"Acta_Inicio"},{"phrase":"acta liquidacion","target":"Acta_Liquidacion"},{"phrase":"acta satisfaccion","target":"Acta_Recibo_Satisfaccion"},{"phrase":"acta recibo satisfaccion","target":"Acta_Recibo_Satisfaccion"},{"phrase":"acta finalizacion","target":"Acta_Recibo_Satisfaccion"},{"phrase":"acta finalizacion recibo satisfaccion","target":"Acta_Recibo_Satisfaccion"},{"phrase":"confidencialidad","target":"Acuerdo_Confidencialidad"},{"phrase":"confidencialidad imparcialidad","target":"Acuerdo_Confidencialidad"},{"phrase":"acuerdo confidencialidad","target":"Acuerdo_Confidencialidad"},{"phrase":"acuerdo confidencialidad imparcialidad","target":"Acuerdo_Confidencialidad"},{"phrase":"compromiso confidencialidad","target":"Acuerdo_Confidencialidad"},{"phrase":"RP","target":"Contrato"},{"phrase":"R.P.","target":"Contrato"},{"phrase":"Contrato","target":"Contrato"},{"phrase":"Contrato OPS","target":"Contrato_OPS"},{"phrase":"Contrato de prestación de servicios","target":"Contrato_OPS"},{"phrase":"Contrato OC","target":"Contrato_OC"},{"phrase":"Contrato de compra","target":"Contrato_OC"},{"phrase":"Contrato OCS","target":"Contrato_OCS"},{"phrase":"Contrato de consultoría","target":"Contrato_OCS"},{"phrase":"Contrato OS","target":"Contrato_OS"},{"phrase":"Contrato de suministros","target":"Contrato_OS"},{"phrase":"Contrato OT","target":"Contrato_OT"},{"phrase":"Contrato de trabajo","target":"Contrato_OT"},{"phrase":"Contrato OP","target":"Contrato_OP"},{"phrase":"Contrato de pago","target":"Contrato_OP"},{"phrase":"Informe Avance","target":"Informe_Actividades"},{"phrase":"Informe de Avance","target":"Informe_Actividades"},{"phrase":"Informe 1","target":"Informe_Actividades"},{"phrase":"Informe No 1","target":"Informe_Actividades"},{"phrase":"Informe de Actividades","target":"Informe_Actividades"}]}</script>
 <script type="module">
@@ -2363,11 +2368,12 @@ function originalDetail(base) {
   return detectVersion(title).rest;
 }
 
-function buildName({fileName, identification, date, group, version = '', parameters = LINEAMIENTOS}) {
+function buildName({fileName, identification, date, group, version = '', noDate = false, parameters = LINEAMIENTOS}) {
   const {base, extension} = splitExtension(fileName);
   // El detalle sale siempre del nombre original; la identificación solo sirve para leer la fecha.
   const words = detailTokens(originalDetail(base), parameters);
-  const head = [compactDate(date), ...(group === 'anexo' ? ['Anexo'] : [])];
+  // «Sin fecha»: el nombre empieza en «Anexo» o en el detalle.
+  const head = [...(noDate ? [] : [compactDate(date)]), ...(group === 'anexo' ? ['Anexo'] : [])];
   const tail = version ? [version] : [];
   const name = () => [...head, ...words, ...tail].join('_') + extension;
   const max = parameters?.largoMaximo ?? LINEAMIENTOS.largoMaximo;
@@ -2385,18 +2391,18 @@ function buildName({fileName, identification, date, group, version = '', paramet
 
 // Nombre escrito a mano: se ordenan el detalle y la versión; la fecha y la
 // marca «Anexo» solo se validan.
-function normalizeManualName(value, {extension = '', parameters = LINEAMIENTOS} = {}) {
+function normalizeManualName(value, {extension = '', noDate = false, parameters = LINEAMIENTOS} = {}) {
   const text = String(value ?? '').trim();
   const m = /^(\d{8}|AAAAMMDD)_(.*)$/.exec(text);
-  if (!m) return {name: text, version: ''};
-  let rest = m[2];
+  if (!m && !noDate) return {name: text, version: ''};
+  let rest = m ? m[2] : text;
   let ext = extension;
   const typed = /\.([A-Za-z0-9]{1,10})$/.exec(rest);
   if (typed) {
     ext = `.${typed[1].toLowerCase()}`;
     rest = rest.slice(0, typed.index);
   }
-  const head = [m[1]];
+  const head = m ? [m[1]] : [];
   const marker = /^\s*anexo(?:[_. -]+|$)/i.exec(rest);
   if (marker) {
     head.push('Anexo');
@@ -2408,19 +2414,24 @@ function normalizeManualName(value, {extension = '', parameters = LINEAMIENTOS} 
 }
 
 const FORMAT_RE = /^(\d{8}|AAAAMMDD)_([A-Za-z0-9]+(?:_[A-Za-z0-9]+)*)(\.[a-z0-9]{1,10})?$/;
+const NO_DATE_RE = /^()([A-Za-z0-9]+(?:_[A-Za-z0-9]+)*)(\.[a-z0-9]{1,10})?$/;
+const DATE_START = /^(?:\d{8}|AAAAMMDD)_/;
 
-function validateName(name, {date, group, extension = '', parameters = LINEAMIENTOS} = {}) {
+// Con noDate (archivo marcado «Sin fecha») el nombre no lleva fecha al inicio.
+function validateName(name, {date, group, extension = '', noDate = false, parameters = LINEAMIENTOS} = {}) {
   const errors = [];
   const value = String(name ?? '');
   const max = parameters?.largoMaximo ?? LINEAMIENTOS.largoMaximo;
-  const match = FORMAT_RE.exec(value);
-  if (!match) errors.push('Revise el formato del nombre');
+  const dated = noDate && DATE_START.test(value);
+  const match = noDate ? (dated ? null : NO_DATE_RE.exec(value)) : FORMAT_RE.exec(value);
+  if (dated) errors.push('Quite la fecha: el archivo está marcado «Sin fecha»');
+  else if (!match) errors.push('Revise el formato del nombre');
   if (value.length > max) errors.push(`Supera ${max} caracteres`);
-  if (!validISO(date)) errors.push('Fecha pendiente o inválida');
-  else if (match && match[1] !== compactDate(date)) errors.push('La fecha del nombre no coincide con la fecha del archivo');
+  if (!noDate && !validISO(date)) errors.push('Fecha pendiente o inválida');
+  else if (!noDate && match && match[1] !== compactDate(date)) errors.push('La fecha del nombre no coincide con la fecha del archivo');
   if (match) {
     const words = match[2].split('_');
-    if (group === 'anexo' && words[0] !== 'Anexo') errors.push('Falta «Anexo» después de la fecha');
+    if (group === 'anexo' && words[0] !== 'Anexo') errors.push(noDate ? 'Falta «Anexo» al inicio' : 'Falta «Anexo» después de la fecha');
     if (group === 'principal' && words[0] === 'Anexo') errors.push('Un Principal no lleva «Anexo»');
     const detail = group === 'anexo' && words[0] === 'Anexo' ? words.slice(1) : words;
     if (detail.length && /^V\d{1,3}$/.test(detail.at(-1))) detail.pop();
@@ -2436,6 +2447,13 @@ function validateName(name, {date, group, extension = '', parameters = LINEAMIEN
 }
 
 const replaceDate = (name, date) => String(name ?? '').replace(/^(?:\d{8}|AAAAMMDD)(?=_)/, compactDate(date));
+
+// Pone o quita la fecha al inicio de un nombre escrito a mano.
+function withDate(name, date, noDate = false) {
+  const text = String(name ?? '');
+  if (noDate) return text.replace(DATE_START, '');
+  return DATE_START.test(text) ? replaceDate(text, date) : `${compactDate(date)}_${text}`;
+}
 
 function replaceVersion(name, version, extension = '') {
   const text = String(name ?? '');
@@ -3134,18 +3152,19 @@ class RenameWorkspace {
   proposedName(record) {
     return buildName({
       fileName: record.file.name, identification: record.identification, date: record.date,
-      group: record.group === 'anexo' ? 'anexo' : 'principal', version: record.version, parameters: this.parameters(),
+      group: record.group === 'anexo' ? 'anexo' : 'principal', version: record.version, noDate: record.noDate, parameters: this.parameters(),
     });
   }
 
   refreshName(record, {updateDate = false} = {}) {
     if (record.nameSource === 'auto') record.name = this.proposedName(record);
-    else if (updateDate) record.name = replaceDate(record.name, record.date);
+    else if (updateDate) record.name = record.noDate ? withDate(record.name, '', true) : replaceDate(record.name, record.date);
   }
 
   // Estado de una fila que no se está leyendo.
   restingStatus(record) {
     if (record.group === 'pending') return 'pending';
+    if (record.noDate) return 'no-date';
     if (record.group === 'anexo') return record.date ? 'dated' : 'pending';
     if (record.dateSource === 'manual') return 'manual';
     if (!record.kind) return 'unreadable';
@@ -3156,7 +3175,7 @@ class RenameWorkspace {
     const identification = this.identify(file.name);
     const record = {
       id: `document-${++this.serial}`, file, group: 'pending', identification, originalIdentification: identification,
-      date: '', dateSource: '', name: '', nameSource: 'auto', nameConfirmed: false, status: 'pending',
+      date: '', dateSource: '', noDate: false, name: '', nameSource: 'auto', nameConfirmed: false, status: 'pending',
       analysis: null, error: '', progress: null, revision: 0, needsTitleReview: false, titleReviewed: false, hasNameCollision: false,
       nameDate: nameDate(file), kind: readableKind(file.name), extension: splitExtension(file.name).extension, version: fileVersion(file), pausedAnalysis: null,
     };
@@ -3210,13 +3229,16 @@ class RenameWorkspace {
     record.group = target;
     record.error = '';
     record.progress = null;
-    const resumed = target === 'principal' && this.resume(record);
+    const resumed = target === 'principal' && !record.noDate && this.resume(record);
     if (!resumed) {
       // Lo que no se va a leer toma ya la fecha del nombre, si la trae.
       if (target === 'anexo' || (target === 'principal' && !this.readable(record))) this.useNameDate(record);
       record.status = this.restingStatus(record);
     }
-    if (record.nameSource === 'manual') {
+    if (record.nameSource === 'manual' && record.noDate) {
+      const name = record.name.replace(/^Anexo_/i, '');
+      record.name = target === 'anexo' ? `Anexo_${name}` : name;
+    } else if (record.nameSource === 'manual') {
       const name = record.name.replace(ANNEX_HEAD, '$1');
       record.name = replaceDate(target === 'anexo' ? name.replace(DATE_HEAD, '$1Anexo_') : name, record.date);
     } else this.refreshName(record);
@@ -3260,7 +3282,7 @@ class RenameWorkspace {
 
   // Respaldo: si la fila no tiene fecha, toma la del nombre original.
   useNameDate(record) {
-    if (record.date || !record.nameDate || record.group === 'pending') return false;
+    if (record.noDate || record.date || !record.nameDate || record.group === 'pending') return false;
     record.date = record.nameDate;
     record.dateSource = 'nombre';
     return true;
@@ -3270,9 +3292,12 @@ class RenameWorkspace {
   applyDate(record, date) {
     if (record.date === date && (record.dateSource === 'manual' || !date)) return;
     this.cancel(record);
+    const hadNoDate = record.noDate && !!date;
+    if (hadNoDate) record.noDate = false;
     record.date = date;
-    record.dateSource = date ? 'manual' : '';
+    record.dateSource = date ? 'manual' : record.noDate ? 'sin-fecha' : '';
     record.error = '';
+    if (hadNoDate && record.nameSource === 'manual') record.name = withDate(record.name, date);
     this.refreshName(record, {updateDate: true});
     record.status = this.restingStatus(record);
   }
@@ -3304,6 +3329,27 @@ class RenameWorkspace {
     return {applied, skipped};
   }
 
+  // «Sin fecha»: el archivo se renombra sin fecha al inicio y no se lee.
+  // Al quitar la marca se vuelve a buscar la fecha (lectura o nombre original).
+  setNoDate(record, value) {
+    if (!this.owns(record) || record.group === 'pending' || record.noDate === !!value) return;
+    this.cancel(record);
+    record.noDate = !!value;
+    record.error = '';
+    record.progress = null;
+    record.date = '';
+    record.dateSource = record.noDate ? 'sin-fecha' : '';
+    record.analysis = null;
+    record.pausedAnalysis = null;
+    if (!record.noDate) this.useNameDate(record);
+    if (record.nameSource === 'manual') record.name = withDate(record.name, record.date, record.noDate);
+    else this.refreshName(record);
+    record.status = this.restingStatus(record);
+    this.reviewNameCollisions();
+    this.notify(record);
+    if (!record.noDate && record.group === 'principal') this.enqueue(record);
+  }
+
   setVersion(record, value) {
     if (!this.owns(record)) return;
     const version = cleanVersion(value);
@@ -3327,8 +3373,8 @@ class RenameWorkspace {
   // campo «Versión» toma la que quedó en el nombre.
   commitName(record, value) {
     if (!this.owns(record)) return;
-    const {name, version} = normalizeManualName(value, {extension: record.extension, parameters: this.parameters()});
-    if (DATE_HEAD.test(name)) record.version = version;
+    const {name, version} = normalizeManualName(value, {extension: record.extension, noDate: record.noDate, parameters: this.parameters()});
+    if (DATE_HEAD.test(name) || record.noDate) record.version = version;
     if (name !== record.name) this.editName(record, name);
     else this.notify(record);
   }
@@ -3459,7 +3505,7 @@ class RenameWorkspace {
   }
 
   readable(record) {
-    return this.owns(record) && record.group === 'principal' && !!record.kind && record.dateSource !== 'manual' &&
+    return this.owns(record) && record.group === 'principal' && !!record.kind && record.dateSource !== 'manual' && !record.noDate &&
       !(!record.needsTitleReview && record.identification.manualDateRequired);
   }
 
@@ -3563,7 +3609,7 @@ class RenameWorkspace {
 
   issues(record) {
     if (record.group === 'pending') return [PENDING_ISSUE];
-    const issues = validateName(record.name, {date: record.date, group: record.group, extension: record.extension, parameters: this.parameters()});
+    const issues = validateName(record.name, {date: record.date, group: record.group, extension: record.extension, noDate: record.noDate, parameters: this.parameters()});
     if (record.group === 'principal' && !record.kind && !validISO(record.date)) {
       const index = issues.indexOf('Fecha pendiente o inválida');
       if (index >= 0) issues[index] = UNREADABLE_ISSUE;
@@ -3762,7 +3808,7 @@ function initializeRename({document: doc, window: win, host, analyzer, glossary 
  <div class="rename-intake"><div class="rename-intake-main"><div class="rename-buttons"><button id="directFolder" class="split-primary" type="button">Añadir carpeta</button><button id="directRefresh" class="split-button" type="button" hidden>Actualizar lista</button><button id="directClear" class="split-button" type="button">Vaciar lista</button></div>
  <p id="directFolders" class="rename-muted">Sin carpetas seleccionadas.</p></div>
  <div id="directDropZone" class="rename-drop-zone" tabindex="0" role="button" aria-label="Añadir archivos o arrastrarlos aquí">o arrastre archivos aquí, o pulse para elegirlos<input id="directFileInput" type="file" multiple hidden></div></div>
- <details class="component-help"><summary>Cómo funciona</summary><p>Se listan los archivos del nivel elegido, sin recorrer subcarpetas. Se omiten los ocultos y los temporales: los que empiezan por «.» o «~$», Thumbs.db y desktop.ini.</p><p>Elija Principal o Anexo en cada fila, o marque varias casillas y use los botones de los marcados. Pulse otra vez el tipo elegido para dejar la fila sin clasificar.</p><p>Los Principales se leen por dentro cuando el formato lo permite (PDF, Word, Excel, PowerPoint, OpenDocument, texto e imágenes con OCR) para encontrar la fecha. El nombre sale siempre del nombre original del archivo; puede editarlo en la fila. Los Anexos no se leen: escriba su fecha o póngala a varios marcados a la vez. Una fecha escrita detiene la lectura de esa fila. Si el nombre original ya trae una fecha (por ejemplo 0001_20261022_…) y la lectura no encuentra una segura, se usa esa y se marca «Fecha del nombre».</p><p>La versión se toma del nombre original (v1, ver. 2, versión 3…) y se puede cambiar o borrar en «Versión».</p><p>Deshacer restaura los nombres originales. Al cerrar se vacían la lista y el historial; los cambios ya aplicados permanecen en la carpeta.</p></details>
+ <details class="component-help"><summary>Cómo funciona</summary><p>Se listan los archivos del nivel elegido, sin recorrer subcarpetas. Se omiten los ocultos y los temporales: los que empiezan por «.» o «~$», Thumbs.db y desktop.ini.</p><p>Elija Principal o Anexo en cada fila, o marque varias casillas y use los botones de los marcados. Pulse otra vez el tipo elegido para dejar la fila sin clasificar.</p><p>Los Principales se leen por dentro cuando el formato lo permite (PDF, Word, Excel, PowerPoint, OpenDocument, texto e imágenes con OCR) para encontrar la fecha. El nombre sale siempre del nombre original del archivo; puede editarlo en la fila. Los Anexos no se leen: escriba su fecha o póngala a varios marcados a la vez. Una fecha escrita detiene la lectura de esa fila. Si el nombre original ya trae una fecha (por ejemplo 0001_20261022_…) y la lectura no encuentra una segura, se usa esa y se marca «Fecha del nombre».</p><p>Si un documento no tiene fecha, marque «Sin fecha» en su fila: el nombre queda sin fecha al inicio (por ejemplo Anexo_Hoja_Vida.pdf) y la fila no se lee. Al escribir una fecha, la marca se quita.</p><p>La versión se toma del nombre original (v1, ver. 2, versión 3…) y se puede cambiar o borrar en «Versión».</p><p>Deshacer restaura los nombres originales. Al cerrar se vacían la lista y el historial; los cambios ya aplicados permanecen en la carpeta.</p></details>
  <div class="rename-table-heading"><h3 id="directTableTitle">Tabla de renombrado</h3><div class="rename-bulk" role="group" aria-label="Acciones con los archivos marcados"><span id="directSelected" class="rename-muted">Ningún archivo marcado</span><button id="directBulkPrincipal" class="split-button" type="button">Marcar como Principal</button><button id="directBulkAnexo" class="split-button" type="button">Marcar como Anexo</button><div class="rename-date-actions"><input id="directDate" type="date" min="1900-01-01" max="2100-12-31" aria-label="Fecha para los archivos marcados"><button id="directApplyDate" class="split-button" type="button">Poner fecha</button></div></div></div>
  <div class="rename-table-wrap" tabindex="0" role="region" aria-label="Tabla de renombrado desplazable"><table class="rename-table" aria-labelledby="directTableTitle"><thead><tr><th scope="col"><input id="directSelectAll" class="rename-select" type="checkbox" aria-label="Marcar todos los archivos"></th><th scope="col">Archivo en carpeta</th><th scope="col">Principal o Anexo</th><th scope="col">Fecha</th><th scope="col">Nombre propuesto</th><th scope="col">Estado y acciones</th></tr></thead><tbody id="directRows"></tbody></table><p id="directEmpty" class="rename-empty">Añada una carpeta para revisar sus archivos.</p></div>
  <div class="rename-toolbar rename-bottom"><p id="directCount"></p><div class="rename-buttons"><button id="directUndo" type="button" class="split-button" disabled>Deshacer última operación</button><button id="directReview" type="button" class="split-primary" disabled>Renombrar</button></div></div>
@@ -3833,7 +3879,12 @@ function initializeRename({document: doc, window: win, host, analyzer, glossary 
     date.max = '2100-12-31';
     date.setAttribute('aria-label', `Fecha de ${record.file.name}`);
     dateText.setAttribute('aria-live', 'polite');
-    dateCell.append(date, dateText);
+    // «Sin fecha»: el archivo se renombra sin fecha al inicio.
+    const noDateField = node('label', '', 'rename-nodate'), noDate = node('input');
+    noDate.type = 'checkbox';
+    noDateField.append(noDate, ' Sin fecha');
+    noDateField.title = 'El nombre irá sin fecha al inicio';
+    dateCell.append(date, dateText, noDateField);
     const nameCell = node('td'), name = node('input', '', 'rename-name'), versionField = node('label', 'Versión', 'rename-version-field');
     const version = node('input', '', 'rename-version'), chars = node('small');
     name.type = 'text';
@@ -3891,6 +3942,11 @@ function initializeRename({document: doc, window: win, host, analyzer, glossary 
       const draft = dateDrafts.get(record.id);
       if (draft && !draft.dirty) { dateDrafts.delete(record.id); render(); }
     });
+    noDate.addEventListener('change', () => edit(() => {
+      dateDrafts.delete(record.id);
+      model.setNoDate(record, noDate.checked);
+      render();
+    }));
     principal.addEventListener('click', () => edit(() => changeType(record, 'principal')));
     annex.addEventListener('click', () => edit(() => changeType(record, 'anexo')));
     confirm.addEventListener('click', () => edit(() => model.confirmName(record)));
@@ -3910,7 +3966,7 @@ function initializeRename({document: doc, window: win, host, analyzer, glossary 
     }));
     preview.addEventListener('click', () => { if (!busy()) void showPreview(record); });
     row.append(selectCell, source, typeCell, dateCell, nameCell, actions);
-    return {row, select, filename, format, folder, preview, remove, principal, annex, typeText, date, dateText, name, versionField, version, chars, state, confirm, restore, retry};
+    return {row, select, filename, format, folder, preview, remove, principal, annex, typeText, date, dateText, noDateField, noDate, name, versionField, version, chars, state, confirm, restore, retry};
   }
 
   function render() {
@@ -3944,9 +4000,11 @@ function initializeRename({document: doc, window: win, host, analyzer, glossary 
         if (!dateDrafts.has(record.id) && view.date.value !== record.date) view.date.value = record.date;
         const dateDraft = dateDrafts.get(record.id);
         const invalidDateDraft = !unclassified && !!dateDraft?.dirty && (!validISO(view.date.value) || !!view.date.validity?.badInput);
-        view.date.hidden = unclassified;
+        view.date.hidden = unclassified || record.noDate;
+        view.noDateField.hidden = unclassified;
+        view.noDate.checked = !!record.noDate;
         view.date.setAttribute('aria-invalid', String(invalidDateDraft));
-        const note = unclassified ? '' : invalidDateDraft ? 'Fecha incompleta · complete o borre'
+        const note = unclassified ? '' : record.noDate ? 'El nombre irá sin fecha' : invalidDateDraft ? 'Fecha incompleta · complete o borre'
           : record.dateSource === 'manual' ? 'Fecha manual' : record.dateSource === 'nombre' ? 'Fecha del nombre' : !record.date && (record.group === 'anexo' || !record.kind) ? 'Escriba la fecha' : '';
         view.dateText.textContent = note;
         view.dateText.hidden = !note;
@@ -3982,7 +4040,7 @@ function initializeRename({document: doc, window: win, host, analyzer, glossary 
       for (const record of all) {
         const view = views.get(record.id);
         view.name.disabled = view.version.disabled = active || record.group === 'pending';
-        view.retry.disabled = active || ['queued', 'analyzing'].includes(record.status) || record.dateSource === 'manual' || (!record.hasNameCollision && record.status === 'manual-required');
+        view.retry.disabled = active || ['queued', 'analyzing'].includes(record.status) || record.dateSource === 'manual' || record.noDate || (!record.hasNameCollision && record.status === 'manual-required');
         view.remove.disabled = active || session.history.some(plan => plan.entry === entries.get(record.id));
         view.remove.title = view.remove.disabled && !active ? 'Deshaga la última operación o vacíe la lista para descartar su historial.' : 'Quitar de la lista';
       }
