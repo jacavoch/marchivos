@@ -11,4 +11,4 @@ Todo ocurre en el navegador. Los archivos no salen del computador y solo cambia 
 
 Este repositorio solo publica la página (`index.html`). El código fuente, las pruebas y la documentación se mantienen en otro repositorio.
 
-MARCHIVOS V1.2.0 · Basado en MarcaDoc V3.7.5 · Creado por Alexander Cavanzo
+MARCHIVOS V1.3.0 · Basado en MarcaDoc V3.7.5 · Creado por Alexander Cavanzo
